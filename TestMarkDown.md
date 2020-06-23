@@ -72,5 +72,6 @@ pre 不套用語法
   ##<span style="color: #0091f1;">參考資料</span>
 
 連結 <BR>
-  [\[Google\] Google 首頁](https://www.google.com)
-  [\[Markdown\] Markdown  語法](https://markdown.tw)
+  [\[Google\] Google 首頁](https://www.google.com) <BR>  
+  [\[Markdown\] Markdown  語法](https://markdown.tw) <BR>  
+  [完整語法說明](https://github.com/younghz/Markdown) <BR>  
