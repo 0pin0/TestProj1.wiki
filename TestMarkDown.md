@@ -30,13 +30,9 @@ pre 不套用語法 <BR>
 * b
 
 圖片<BR>
-<img width=200 src=
-https://lh3.googleusercontent.com/nOzJX2GCiHpLhGHk_u8O-2PPLJwN9D8vqSGJWXryk0TGv0mgOK8Z0kRv2oyN18tzTLt_L5BO=w640-h400-e365
-">
+<img width=200 src=https://lh3.googleusercontent.com/nOzJX2GCiHpLhGHk_u8O-2PPLJwN9D8vqSGJWXryk0TGv0mgOK8Z0kRv2oyN18tzTLt_L5BO=w640-h400-e365">
 
-<img width=200 src=
-https://snowmiku.com/2017/images/info_mainvisual.jpg 
-">
+<img width=200 src=https://snowmiku.com/2017/images/info_mainvisual.jpg">
  
 紅字<BR>
 `redword`
