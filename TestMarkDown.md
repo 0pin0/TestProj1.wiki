@@ -31,11 +31,11 @@ pre 不套用語法 <BR>
 
 圖片<BR>
 
-https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png
+![]( https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png )
 
-<img width=200 src=https://lh3.googleusercontent.com/nOzJX2GCiHpLhGHk_u8O-2PPLJwN9D8vqSGJWXryk0TGv0mgOK8Z0kRv2oyN18tzTLt_L5BO=w640-h400-e365">
+![]( https://lh3.googleusercontent.com/nOzJX2GCiHpLhGHk_u8O-2PPLJwN9D8vqSGJWXryk0TGv0mgOK8Z0kRv2oyN18tzTLt_L5BO=w640-h400-e365 | width=200 )
 
-<img width=200 src=https://snowmiku.com/2017/images/info_mainvisual.jpg">
+![]( https://snowmiku.com/2017/images/info_mainvisual.jpg  | width=200 )
  
 紅字<BR>
 `redword`
