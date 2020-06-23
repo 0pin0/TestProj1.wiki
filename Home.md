@@ -1,5 +1,7 @@
 Welcome to the TestProj1 wiki!
 
+[toPage2](https://github.com/0pin0/TestProj1/wiki/page2)
+
 <span style="font-family: sans-serif; font-size: large;">/* HTML內容 */ <BR> </span>
 
 閱讀更多  <BR>
