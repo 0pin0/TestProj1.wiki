@@ -1,15 +1,23 @@
 
-# 目錄	
+# 目錄 (遊戲說明文件)
 
 [遊戲目的](https://github.com/0pin0/TestProj1/wiki/THLib-%E9%81%8A%E6%88%B2%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6#%E9%81%8A%E6%88%B2%E7%9B%AE%E7%9A%84) <BR>
 
 [場景](https://github.com/0pin0/TestProj1/wiki/THLib-%E9%81%8A%E6%88%B2%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6#%E5%A0%B4%E6%99%AF) <BR>
 標題, 選擇模式/難度/使用單位, 戰鬥場景
 
+[戰鬥方式](https://github.com/0pin0/TestProj1/wiki/THLib-%E9%81%8A%E6%88%B2%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6#%E6%88%B0%E9%AC%A5%E6%96%B9%E5%BC%8F) <BR>
 
-[]() <BR>
-[]() <BR>
-[]() <BR>
+[單位](https://github.com/0pin0/TestProj1/wiki/THLib-%E9%81%8A%E6%88%B2%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6#%E5%96%AE%E4%BD%8D) <BR>
+我方單位, 敵方單位, BOSS波次
+
+[技能](https://github.com/0pin0/TestProj1/wiki/THLib-%E9%81%8A%E6%88%B2%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6#%E6%8A%80%E8%83%BD) <BR>
+常駐技能, BUFF技能, 特別技能
+
+[BUFF](https://github.com/0pin0/TestProj1/wiki/THLib-%E9%81%8A%E6%88%B2%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6#buff) <BR>
+
+[符卡](https://github.com/0pin0/TestProj1/wiki/THLib-%E9%81%8A%E6%88%B2%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6#%E7%AC%A6%E5%8D%A1) <BR>
+火水木金土符
 
 # 遊戲目的	
 
