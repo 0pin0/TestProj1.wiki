@@ -1,5 +1,8 @@
 測試MarkDown語法
 
+[語法網頁](https://markdown.tw/)
+[grid](https://blog.fntsr.tw/articles/726/)
+
 [toPage2](https://github.com/0pin0/TestProj1/wiki/page2)
 
 
@@ -48,12 +51,19 @@ https://github.com/0pin0/TestProj1/blob/master/UploadPic/AnsRight.png
 紅字<BR>
 `redword`
   
-表格 <BR>
+html表格 <BR>
 <table>
     <tr>
         <td>Foo</td>
     </tr>
 </table>
+
+Markdown表格 <BR>
+field|field|field
+-----|-----|-----
+value|value|value
+value|value|value
+
 
   
 <details>
